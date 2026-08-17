@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONFIDENTIAL: Pavi Anna Personal Dossier</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BACKGROUND GRID AND GLOWS -->
+    <div class="grid-overlay"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- 1. DECRYPTION SYSTEM OVERLAY (Opening Screen) -->
+    <div class="overlay-container" id="terminalOverlay">
+        <div class="terminal-card">
+            <div class="terminal-header">
+                <div class="terminal-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="terminal-title">WORKPLACE ESCAPE TERMINAL v9.04</div>
+            </div>
+            <div class="terminal-content">
+                <div class="warning-glitch">WARNING: CONFIDENTIAL WORK-JAIL INTEL DETECTED</div>
+                <p class="terminal-text"><span class="cmd-prompt">></span> Scanner status: <span class="text-alert">ACTIVE (BANGALORE OFFICE)</span></p>
+                <p class="terminal-text"><span class="cmd-prompt">></span> Target identified: <span class="text-highlight">PAVI ANNA</span> (Colleague / Desk Neighbor)</p>
+                <p class="terminal-text"><span class="cmd-prompt">></span> Detected anomalies: Booking meetings that could have been emails (High), Coffee break frequency (Extreme), Writing clean code (Decrypted: Error 404)</p>
+                <p class="terminal-text status-blink"><span class="cmd-prompt">></span> AWAITING DECRYPTION KEY...</p>
+                
+                <div class="action-zone">
+                    <button class="decrypt-btn" id="decryptBtn">
+                        <span class="btn-text">DECRYPT OFFICE DOSSIER</span>
+                        <span class="scanner-bar"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN APP WRAPPER (Hidden initially) -->
+    <div class="app-wrapper hidden" id="mainApp">
+        <!-- GLOBAL APP HEADER -->
+        <header class="app-header">
+            <div class="header-tag">CLASSIFIED // CORPORATE SURVIVOR INTELLIGENCE</div>
+            <h1 class="header-title">PAVI ANNA PERFORMANCE REPORT</h1>
+            <p class="header-subtitle">Status: Successfully survived and escaped that dreaded corporate jail in Bangalore.</p>
+        </header>
+
+        <!-- 2. REVEAL: DOSSIER META-DATA CARD -->
+        <section class="section profile-section">
+            <div class="section-badge">OFFICE METRICS</div>
+            <div class="dossier-grid">
+                <!-- Left: Profile Scan -->
+                <div class="profile-card">
+                    <div class="scanner-box">
+                        <img src="assets/images/selfie_green.jpg" alt="Pavi Anna Profile" class="scan-image">
+                        <div class="scan-line"></div>
+                        <div class="target-scope">
+                            <span class="corner tl"></span>
+                            <span class="corner tr"></span>
+                            <span class="corner bl"></span>
+                            <span class="corner br"></span>
+                        </div>
+                    </div>
+                    <div class="profile-badge">SUBJECT MUGSHOT #01</div>
+                </div>
+
+                <!-- Right: Stats Grid -->
+                <div class="stats-panel">
+                    <div class="stats-header">
+                        <h2>SUBJECT DATA SHEET</h2>
+                        <div class="status-indicator">
+                            <span class="indicator-dot blinking-green"></span> IN MEETING / AWAY
+                        </div>
+                    </div>
+                    
+                    <div class="birthday-banner-inline" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px dashed rgba(255, 255, 255, 0.12); text-align: left;">
+                        <h2 class="final-wish-inline" style="font-family: var(--font-header); font-size: 1.8rem; color: #ffffff; text-shadow: 0 0 15px rgba(0, 210, 255, 0.4); margin-bottom: 8px; font-weight: 800; letter-spacing: 0.5px;">HAPPY BIRTHDAY PAVI ANNA!</h2>
+                        <div class="final-sub-inline" style="font-size: 0.95rem; color: #94a3b8; margin-bottom: 20px; line-height: 1.4;">Unfortunately for you, you're still stuck with me as your sister, even in long distance.</div>
+                        <button class="celebrate-btn" id="celebrateBtn" style="padding: 14px 30px; font-size: 0.95rem; border-radius: 30px;">LAUNCH CELEBRATORY CHAOS 💥</button>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-label">ASSIGNED ROLE:</span>
+                            <span class="stat-value">Senior Partner-in-Crime (The Bangalore Office)</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">DAYS SURVIVED ON EARTH:</span>
+                            <span class="stat-value text-gold" id="daysCounter">Calculating...</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">CURRENT AGE:</span>
+                            <span class="stat-value text-cyan">30 Years (Level 30 Completed! 🎂)</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">SPECIAL THREAT LEVEL:</span>
+                            <span class="stat-value text-purple">Weight loss journey (Target achieved! Melted calories away through jogging, walking, and pure diet discipline 🏃‍♂️🚶‍♂️🥗)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PHOTO SECTION: THE EVIDENCE GALLERY -->
+        <section class="section gallery-section">
+            <div class="section-badge">EXHIBITS OF EVIDENCE</div>
+            <h2 class="section-title">THE OFFICE GALLERY</h2>
+            <p class="section-desc">Classified photographic evidence of various corporate shenanigans, coding blockages, and team events in Bangalore. <strong>Tap/Hover to flip the dossier cards and read the HR reports.</strong></p>
+
+            <div class="evidence-grid">
+                <!-- PHOTO 1: TROPHY -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/trophy.jpg" alt="Ex A">
+                            <div class="card-tag">EXHIBIT A: BEST EMPLOYEE AWARD</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/group_friends.jpg" alt="Ex A Back">
+                            <div class="card-tag">EXHIBIT A: AWARD NIGHT CELEBRATION</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 2: WINDOW -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/window.jpg" alt="Ex B">
+                            <div class="card-tag">EXHIBIT B: PVR CINEMA GLOW</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/bw_pose.jpg" alt="Ex B Back">
+                            <div class="card-tag">EXHIBIT B: WEIGHT LOSS KICKOFF</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 3: BW POSE -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/bw_pose.jpg" alt="Ex C">
+                            <div class="card-tag">EXHIBIT C: WEIGHT LOSS KICKOFF</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/eating_banana_leaf.jpg" alt="Ex C Back">
+                            <div class="card-tag">EXHIBIT C: VANYA RESORT FEAST</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 4: EATING BANANA LEAF -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/eating_banana_leaf.jpg" alt="Ex D">
+                            <div class="card-tag">EXHIBIT D: VANYA RESORT FEAST</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/group_couch.jpg" alt="Ex D Back">
+                            <div class="card-tag">EXHIBIT D: ENA, ME, & BRO</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 5: GROUP COUCH -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/group_couch.jpg" alt="Ex E">
+                            <div class="card-tag">EXHIBIT E: ENA, ME, & BRO</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/group_friends.jpg" alt="Ex E Back">
+                            <div class="card-tag">EXHIBIT E: THE AWARD NIGHT CREW</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 6: GROUP FRIENDS -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/group_friends.jpg" alt="Ex F">
+                            <div class="card-tag">EXHIBIT F: THE AWARD NIGHT CREW</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/sibling_night.jpg" alt="Ex F Back">
+                            <div class="card-tag">EXHIBIT F: ME AND PAVI BRO #01</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 7: SIBLING NIGHT -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/sibling_night.jpg" alt="Ex G">
+                            <div class="card-tag">EXHIBIT G: ME AND PAVI BRO #01</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/sibling_stand.jpg" alt="Ex G Back">
+                            <div class="card-tag">EXHIBIT G: ME AND PAVI BRO #02</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 8: SIBLING STAND -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/sibling_stand.jpg" alt="Ex H">
+                            <div class="card-tag">EXHIBIT H: ME AND PAVI BRO #02</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/selfie_green.jpg" alt="Ex H Back">
+                            <div class="card-tag">EXHIBIT H: THE WHATSAPP DEBUT</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHOTO 9: GREEN SELFIE -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="assets/images/selfie_green.jpg" alt="Ex I">
+                            <div class="card-tag">EXHIBIT I: THE WHATSAPP DEBUT</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <img src="assets/images/trophy.jpg" alt="Ex I Back">
+                            <div class="card-tag">EXHIBIT I: BEST EMPLOYEE AWARD</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. AWARDS SECTION -->
+
+
+        <!-- 5. THE SIBLING ROAST SLIDER -->
+        <section class="section roast-section">
+            <div class="section-badge">PERFORMANCE APPRAISAL</div>
+            <h2 class="section-title">ROAST LEVEL SIMULATOR</h2>
+            <p class="section-desc">Adjust the slider below to dial up the heat. Warning: Level 5 represents a critical Performance Improvement Plan (PIP) feedback.</p>
+
+            <div class="roast-simulator">
+                <div class="reactor-display">
+                    <div class="temp-gauge">
+                        <div class="temp-bar" id="tempBar"></div>
+                    </div>
+                    <div class="reactor-header">
+                        <span>REACTOR TEMP: <span id="reactorTemp" class="text-green">SAFE</span></span>
+                        <span>BURN STAGE: <span id="burnStage">1/5</span></span>
+                    </div>
+                    <div class="terminal-insult-box">
+                        <span class="cmd-prompt">></span> <span id="roastText">Loading insults...</span>
+                    </div>
+                </div>
+
+                <div class="control-panel">
+                    <label for="roastSlider">ROAST LEVEL SELECTOR</label>
+                    <input type="range" id="roastSlider" min="1" max="5" value="1" class="neon-slider">
+                    <div class="slider-labels">
+                        <span>Mild Appraisal</span>
+                        <span>KPI Warning</span>
+                        <span>Office Menace</span>
+                        <span>Bug Creator</span>
+                        <span>PIP LEVEL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. THE SECRET WHOLESOME LOCKBOX -->
+        <section class="section lock-section">
+            <div class="section-badge">SECURITY VAULT</div>
+            <h2 class="section-title">ENCRYPTED PROTOCOL: SISTER-BROTHER BOND</h2>
+            <p class="section-desc">A secure container holding a message too sentimental for standard workplace channels. Security clearance required to open.</p>
+
+            <div class="lockbox-container" id="lockbox">
+                <div class="vault-front" id="vaultFront">
+                    <div class="lock-graphic">
+                        <div class="lock-ring"></div>
+                        <svg viewBox="0 0 24 24" width="60" height="60" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="lock-svg"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    </div>
+                    <div class="lock-status-text">ENCRYPTED SIS-BRO DATA DETECTED</div>
+                    <p class="lock-sub">WARNING: Content contains highly sentimental memories. System detection flags potential long-distance emotional connection. Proceed with caution.</p>
+                    <button class="unlock-btn" id="unlockBtn">
+                        <span class="btn-text">BYPASS SECURITY PROTOCOL</span>
+                    </button>
+                </div>
+                
+                <div class="vault-back hidden" id="vaultBack">
+                    <div class="letter-stamp">❤️ DECRYPTED PERSONAL TIMELINE</div>
+                    <div class="vault-header">
+                        <h2>DECRYPTED TRANSMISSION: SIBLING LOGS</h2>
+                        <span class="confidential-stamp">UNBREAKABLE</span>
+                    </div>
+                    <div class="letter-content">
+                        <p>Okay, fine. Let's step away from the corporate performance reviews for a moment.</p>
+                        <p>Honestly, <strong>Pavi Anna</strong>, who would have guessed a simple corporate connection would turn into such a deep sibling bond? Let's take a look at the decrypted timeline database:</p>
+                        
+                        <div class="timeline-container" style="margin: 28px 0; padding-left: 20px; border-left: 2px solid var(--neon-cyan); text-align: left; font-size: 0.95rem;">
+                            <div class="timeline-item" style="margin-bottom: 18px; position: relative;">
+                                <span class="timeline-dot" style="position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background-color: var(--neon-cyan); box-shadow: 0 0 8px var(--neon-cyan);"></span>
+                                <strong style="color: var(--neon-cyan); font-family: var(--font-header);">#01 FIRST CONTACT:</strong> A simple corporate Slack call that started our communication logs.
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 18px; position: relative;">
+                                <span class="timeline-dot" style="position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background-color: var(--neon-purple); box-shadow: 0 0 8px var(--neon-purple);"></span>
+                                <strong style="color: var(--neon-purple); font-family: var(--font-header);">#02 THE BREAKTHROUGH:</strong> Our first proper phone call that lasted for **more than an hour**, sharing personal stories and realizing we were kindred spirits.
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 18px; position: relative;">
+                                <span class="timeline-dot" style="position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background-color: var(--neon-gold); box-shadow: 0 0 8px var(--neon-gold);"></span>
+                                <strong style="color: var(--neon-gold); font-family: var(--font-header);">#03 THE HEADQUARTERS MEET:</strong> Shaking hands and meeting in person for the first time in the Bangalore office.
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 18px; position: relative;">
+                                <span class="timeline-dot" style="position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background-color: var(--neon-green); box-shadow: 0 0 8px var(--neon-green);"></span>
+                                <strong style="color: var(--neon-green); font-family: var(--font-header);">#04 THE ESCAPE TRIP:</strong> Our first memorable getaway to **The Vanya Resort, Bangalore**, making life memories far away from code and bugs.
+                            </div>
+                            <div class="timeline-item" style="margin-bottom: 18px; position: relative;">
+                                <span class="timeline-dot" style="position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background-color: var(--neon-red); box-shadow: 0 0 8px var(--neon-red);"></span>
+                                <strong style="color: var(--neon-red); font-family: var(--font-header);">#05 THE EXIT SYNC:</strong> Handing in our resignations and **leaving that dreaded office in the exact same month**.
+                            </div>
+                        </div>
+                        
+                        <p>And even though we've both moved on from that office and live far apart, I'm so incredibly grateful that we continue our bond as **sister and brother (sis & bro)** across the miles.</p>
+                        <p>Thanks for always having my back, guiding me, listening to my rants, and being the best elder brother (Anna) I could have asked for. You're an absolute gem of a person, and I hope this year brings you massive success, code that builds on the first run, and all the filter coffee and delicious food you can possibly consume!</p>
+                        
+                        <p class="letter-sign">With lots of love and respect,<br><span class="sign-name">Your Favorite Sister</span></p>
+                    </div>
+                    <button class="lock-again-btn" id="lockAgainBtn">RE-ENGAGE SECURITY SHIELD</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. FINAL: HAPPY BIRTHDAY SECTION -->
+        <footer class="final-banner" style="margin-top: 40px; border-top: 1px solid var(--border-color); padding: 20px 0; text-align: center;">
+            <div class="footer-tag" style="margin-top: 0;">Made with 🤬 & ❤️ in Bangalore. sibling_rating = "Unbreakable".</div>
+        </footer>
+    </div>
+
+    <!-- Web Audio API for simulated hacker synth effects (optional/runs on interaction) -->
+    <script src="script.js"></script>
+</body>
+</html>
